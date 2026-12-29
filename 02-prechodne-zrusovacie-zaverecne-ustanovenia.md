@@ -36,6 +36,12 @@ Keďže štátne sviatky sú podľa § 2 ods. 1 dňami pracovného pokoja, ak z�
 
 Pre súčasnosť je § 4a obsolétny – jeho pôsobnosť sa vyčerpala uplynutím roka 2018. V praxi môže mať význam už len pri posudzovaní historických pracovnoprávnych nárokov, výpočtu lehôt alebo dokumentov, ktoré sa viažu na 30. október 2018.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/77/2019](https://obcan.justice.sk/content/public/item/63143212-3e92-4f1f-a4a1-5c0dcef6cd1c) — 25. 6. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-77-2019.md)
+  > „Je zrejmé, že žalovaný podal odvolanie elektronickými prostriedkami (e-mailom) bez autorizácie 31. októbra 2018, teda v posledný deň odvolacej lehoty (keďže 30. október 2018 bol štátnym sviatkom v zmysle § 4a zákona č. 241/1993 Z.z. o štátnych sviatkoch).“
+  *Poznámka:* Prechodné ustanovenie sa vzťahovalo len na rok 2018.
+
 ### § 4b — Prechodné ustanovenie k úpravám účinným od 1. novembra 2025
 
 **Znenie predpisu:**

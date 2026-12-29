@@ -34,6 +34,11 @@ Niektoré dni sa v zákone objavujú v dvoch kategóriách súčasne. Napríklad
 
 Príklad: Zamestnávateľ s nepretržitou prevádzkou zostavuje rozvrh na september 2026. Utorok 1. september 2026 je síce štátnym sviatkom (Deň Ústavy Slovenskej republiky), podľa § 2 ods. 3 však nie je dňom pracovného pokoja, a preto ho zamestnávateľ v rozvrhu posudzuje ako bežný pracovný deň.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/65/2024](https://obcan.justice.sk/content/public/item/e933578f-f101-4415-90fa-2a6066942d32) — 25. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-65-2024.md)
+  > „Správny súd nedoručil kasačnú sťažnosť žalovanému, pretože ju považoval za oneskorene podanú. Prehliadol totiž, že posledný deň lehoty pripadol na piatok 5. júla 2024, čo je štátny sviatok a deň pracovného pokoja [§ 1 písm. b) a § 2 ods. 1 zákona NR SR č. 241/1993 Z. z. o štátnych sviatkoch, dňoch pracovného pokoja a pamätných dňoch v znení neskorších predpisov], po ktorom nasledoval víkend, takže posledným dňom lehoty sa stal pondelok 8. júla 2024 (porov. § 69 ods. 5 SSP).“
+
 ### § 2 — Dni pracovného pokoja
 
 **Znenie predpisu:**
@@ -75,6 +80,13 @@ Pri písm. e) a j) zákon pripája výhradu „ak § 4b neustanovuje inak“. Id
 Z hľadiska výkladu stojí za pozornosť rozdiel medzi odsekom 3 a § 4b. Kým odsek 3 výslovne uvádza, že dotknuté dni nie sú ani sviatkom podľa osobitného predpisu, § 4b pri 15. septembri a 8. máji v roku 2026 uvádza iba to, že nie sú dňami pracovného pokoja. Vzhľadom na prepojenie pojmu deň pracovného pokoja so Zákonníkom práce cez poznámku [1] a na rovnaký účel oboch úprav sa javí ako opodstatnený výklad, že ani tieto dni v roku 2026 nemali byť v pracovnoprávnom režime posudzované ako sviatky; textový rozdiel však môže v praxi vyvolávať otázky.
 
 Príklad: Zamestnankyňa v administratíve sa pýta, či má v stredu 28. októbra 2026 voľno. Hoci ide o štátny sviatok (Deň vzniku samostatného česko-slovenského štátu), podľa § 2 ods. 3 nejde o deň pracovného pokoja ani o sviatok podľa Zákonníka práce; ide o bežný pracovný deň.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/53/2025](https://obcan.justice.sk/content/public/item/5908563e-fba9-4701-b492-d1e9b7fdb092) — 26. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-53-2025.md)
+  > „V záujme úplnosti sa poznamenáva, že lehota na podanie kasačnej sťažnosti síce uplynula 21. apríla 2025, tento deň bol však Veľkonočný pondelok, ktorý je dňom pracovného pokoja [§ 2 ods. 2 písm. c) zákona č. 241/1993 Z. z. o štátnych sviatkoch, dňoch pracovného pokoja a pamätných dňoch]. Podľa § 69 ods. 5 SSP tak posledným dňom tejto lehoty bol utorok 22. apríl 2025, kedy bola kasačná sťažnosť riadne a včas podaná.“
+- *NSS SR* [7Ssk/65/2024](https://obcan.justice.sk/content/public/item/e933578f-f101-4415-90fa-2a6066942d32) — 25. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-65-2024.md)
+  > „Správny súd nedoručil kasačnú sťažnosť žalovanému, pretože ju považoval za oneskorene podanú. Prehliadol totiž, že posledný deň lehoty pripadol na piatok 5. júla 2024, čo je štátny sviatok a deň pracovného pokoja [§ 1 písm. b) a § 2 ods. 1 zákona NR SR č. 241/1993 Z. z. o štátnych sviatkoch, dňoch pracovného pokoja a pamätných dňoch v znení neskorších predpisov], po ktorom nasledoval víkend, takže posledným dňom lehoty sa stal pondelok 8. júla 2024 (porov. § 69 ods. 5 SSP).“
 
 ### § 3 — Pamätné dni
 
