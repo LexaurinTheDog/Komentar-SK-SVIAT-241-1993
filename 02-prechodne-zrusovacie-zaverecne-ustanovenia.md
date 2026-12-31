@@ -42,6 +42,8 @@ Pre súčasnosť je § 4a obsolétny – jeho pôsobnosť sa vyčerpala uplynut�
   > „Je zrejmé, že žalovaný podal odvolanie elektronickými prostriedkami (e-mailom) bez autorizácie 31. októbra 2018, teda v posledný deň odvolacej lehoty (keďže 30. október 2018 bol štátnym sviatkom v zmysle § 4a zákona č. 241/1993 Z.z. o štátnych sviatkoch).“
   *Poznámka:* Prechodné ustanovenie sa vzťahovalo len na rok 2018.
 
+**Vplyv sviatku na včasnosť odvolania.** Najvyšší súd v bodoch 16 až 19 odlíšil posledný deň odvolacej lehoty od lehoty na doplnenie neautorizovaného podania. Vzhľadom na sviatok 30. októbra 2018 pripadol posledný deň na 31. október. Vtedy žalovaný podal odvolanie e-mailom. Keďže autorizované podanie doručil 5. novembra v desaťdňovej lehote, účinky sa zachovali už ku dňu pôvodného podania. Najvyšší súd preto zrušil uznesenie o odmietnutí odvolania pre oneskorenosť a vec vrátil odvolaciemu súdu. (ECLI:SK:NSSR:2019:6118221867.1)
+
 ### § 4b — Prechodné ustanovenie k úpravám účinným od 1. novembra 2025
 
 **Znenie predpisu:**
